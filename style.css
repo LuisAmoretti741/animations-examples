@@ -1,0 +1,104 @@
+body{
+    height: 100vh;
+    background-color: black;
+    display: grid;
+    place-items: center;    
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: crimson;
+    /* width: 100px;
+    height: 100px; */
+    animation-name: megarotazione, superanimazione,ultraskew/* gigascale*/ /*,ipertraslazione*/;
+    animation-duration: 2s;
+    animation-play-state: running;
+    animation-iteration-count: infinite;
+    animation-delay: 0;
+    animation-direction: alternate;
+    /* animation-fill-mode: forwards; */
+    animation-timing-function: ease-in-out; 
+    /* transform-origin: top right; */
+}
+
+.box:hover{
+    animation-play-state: paused;
+}
+
+@keyframes superanimazione {
+    0%{
+        background-color: crimson;
+        width: 100px;
+        height: 100px;
+    }
+    50%{
+        border-radius: 50%;
+        background-color: lime;
+        width: 100px;
+        height: 100px;
+    }
+    100%{
+        background-color: blue;
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@keyframes megarotazione {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(-360deg);
+    }
+}
+
+/* @keyframes ipertraslazione {
+    0%{
+        transform: translate(0px, 0px);
+    }
+    33%{
+        transform: translate(100px, 0px);
+    }  
+    66%{
+        transform: translate(100px, 100px);
+    }  
+} */
+
+@keyframes gigascale {
+    0%{
+        transform : scale(1);
+    }
+    100%{
+        transform: scale(4,2);
+    }
+    
+}
+
+@keyframes ultraskew {
+    0%{
+        transform : skew(0deg , 0deg);
+    }
+    100%{
+        transform: skew(90deg, 180deg);
+    }
+    
+}
+
+.little-box{
+    background-color: #cc8d17;
+    width: 50px;
+    height: 50px;
+    animation-name: megarotazione;
+    animation-duration: 0.5s;
+    animation-play-state: paused;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+    animation-timing-function: ease-in-out;
+}
+
+.little-box:hover{
+    animation-play-state: running;
+}
