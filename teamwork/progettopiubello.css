@@ -1,100 +1,117 @@
-body {
+body{
     height: 100vh;
-    background-color: black;
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-    column-gap: 2px;
-    margin: 0;
+    padding: 0px;
+    margin: 0px;
 }
 
-html,
-body {
+@keyframes spin {
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+* {
+    box-sizing: border-box;
     margin: 0px;
     padding: 0px;
 }
 
-.serpente {
-    height: 50px;
-    flex-grow: 1;
-    background-color: crimson;
-    animation-name: translate, grow, skew;
-    animation-duration: 1s;
-    animation-play-state: running;
-    animation-timing-function: ease-in-out;
-    animation-iteration-count: infinite;
-    animation-direction: alternate;
+.spinner-box {
+    height: 100vh;
+    background-image: url("https://i.pinimg.com/736x/63/32/87/63328778534e139d9d1dede3531a0519.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-@keyframes translate {
-    0% {
-        transform: translate(0px, 0px);
-    }
-
-    100% {
-        transform: translate(0px, 0px);
-    }
+.sistema-solare {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-@keyframes grow {
-    from {
-        height: 10px;
-        background-color: violet;
-    }
-
-    to {
-        height: 100vh;
-    }
+.orbita {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #fafbfC;
+    border-radius: 50%;
 }
 
-@keyframes skew {
-    0% {
-        transform: skew(0deg, 0deg);
-    }
-
-    100% {
-        transform: skew(90deg, 180deg);
-    }
+.nettuno-orbita{
+    width: 560px;
+    height: 560px;
+    animation: spin 32s linear 0s infinite;
 }
 
-
-
-.delay1 {
-    animation-delay: 1s;
+.urano-orbita{
+    width: 490px;
+    height: 490px;
+    animation: spin 28s linear 0s infinite;
 }
 
-.delay2 {
-    animation-delay: 1.1s;
+.saturno-orbita{
+    width: 420px;
+    height: 420px;
+    animation: spin 24s linear 0s infinite;
 }
 
-.delay3 {
-    animation-delay: 1.2s;
+.giove-orbita{
+    width: 370px;
+    height: 370px;
+    animation: spin 20s linear 0s infinite;
 }
 
-.delay4 {
-    animation-delay: 1.3s;
+.marte-orbita{
+    width: 300px;
+    height: 300px;
+    animation: spin 16s linear 0s infinite;
 }
 
-.delay5 {
-    animation-delay: 1.4s;
+.terra-orbita {
+    width: 230px;
+    height: 230px;
+    animation: spin 12s linear 0s infinite;
 }
 
-.delay6 {
-    animation-delay: 1.5s;
+.venere-orbita {
+    width: 160px;
+    height: 160px;
+    animation: spin 7.4s linear 0s infinite;
 }
 
-.delay7 {
-    animation-delay: 1.6s;
+.mercurio-orbita {
+    width: 90px;
+    height: 90px;
+    animation: spin 3s linear 0s infinite;
 }
 
-.delay8 {
-    animation-delay: 1.7s;
+.planet {
+    position: absolute;
+    top: -5px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #3ff9dc;
 }
 
-.delay9 {
-    animation-delay: 1.8s;
+.giove{
+    width: 15px;
+    height: 15px;
 }
 
-.delay10 {
-    animation-delay: 1.9s;
+.sole {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: yellow;
 }
